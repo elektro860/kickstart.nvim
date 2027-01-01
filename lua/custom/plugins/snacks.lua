@@ -46,6 +46,7 @@ vim.pack.add { { src = gh 'folke/snacks.nvim' } }
 local Snacks = require 'snacks'
 Snacks.setup(opts)
 
+vim.keymap.set('n', '<leader>sl', Snacks.lazygit.open)
 vim.keymap.set('n', '<leader>sh', Snacks.picker.help, { desc = '[S]earch [H]elp' })
 vim.keymap.set('n', '<leader>sk', Snacks.picker.keymaps, { desc = '[S]earch [K]eymaps' })
 vim.keymap.set('n', '<leader>sf', Snacks.picker.files, { desc = '[S]earch [F]iles' })
